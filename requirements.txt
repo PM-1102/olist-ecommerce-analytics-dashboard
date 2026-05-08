@@ -1,0 +1,44 @@
+# Olist E-Commerce Revenue Leakage & Customer Analytics Dashboard
+# Python Project Dependencies
+# 
+# Installation: pip install -r requirements.txt
+# Python Version: 3.8 or higher recommended
+
+# =========================================
+# Core Data Processing
+# =========================================
+pandas==2.0.3
+numpy==1.24.3
+
+# =========================================
+# Database & ORM
+# =========================================
+sqlalchemy==2.0.19
+pymysql==1.1.0
+
+# =========================================
+# Jupyter & Analysis (Optional)
+# =========================================
+jupyter==1.0.0
+ipython==8.14.0
+notebook==7.0.0
+
+# =========================================
+# Data Analysis & Visualization (Optional)
+# =========================================
+matplotlib==3.7.2
+seaborn==0.12.2
+scikit-learn==1.3.0
+
+# =========================================
+# Utilities
+# =========================================
+python-dotenv==1.0.0
+
+# =========================================
+# Development Tools (Optional)
+# =========================================
+# Uncomment if using for development:
+# black==23.7.0
+# flake8==6.1.0
+# pytest==7.4.0
